@@ -1,0 +1,32 @@
+<svg width="240" height="70" viewBox="0 0 240 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Modern gradient background for icon -->
+  <defs>
+    <linearGradient id="transIconGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2d5649;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a3d32;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="transTextGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#2d5649;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a3d32;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="bgGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:rgba(45, 86, 73, 0.1);stop-opacity:1" />
+      <stop offset="100%" style="stop-color:rgba(45, 86, 73, 0.05);stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Enhanced background circle with gradient -->
+  <circle cx="40" cy="35" r="28" fill="url(#bgGradient)"/>
+  
+  <!-- Enhanced magnifying glass icon with gradient -->
+  <circle cx="40" cy="35" r="20" stroke="url(#transIconGradient)" stroke-width="5" fill="none"/>
+  <circle cx="40" cy="35" r="15" stroke="url(#transIconGradient)" stroke-width="2" fill="none" opacity="0.6"/>
+  <rect x="55" y="50" width="12" height="5" rx="2.5" transform="rotate(45 55 50)" fill="url(#transIconGradient)"/>
+  
+  <!-- Modern JobHunt text with enhanced styling -->
+  <text x="75" y="45" font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="900" font-style="italic" fill="url(#transTextGradient)" text-anchor="start">Job</text>
+  <text x="155" y="45" font-family="'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="900" font-style="italic" fill="url(#transTextGradient)" text-anchor="start">Hunt</text>
+  
+  <!-- Modern accent line -->
+  <line x1="75" y1="50" x2="200" y2="50" stroke="url(#transTextGradient)" stroke-width="2" opacity="0.3"/>
+</svg> 
