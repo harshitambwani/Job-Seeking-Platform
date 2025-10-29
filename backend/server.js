@@ -1,4 +1,4 @@
-import app from "./app.js";
+import initializeApp from "./app.js";
 import cloudinary from "cloudinary";
 
 // Debug: Log environment variables
@@ -13,6 +13,16 @@ cloudinary.v2.config({
   api_secret: process.env.CLOUDINARY_CLIENT_SECRET,
 });
 
-app.listen(process.env.PORT, () => {
-  console.log(`Server running at port ${process.env.PORT}`);
-});
+const startServer = async () => {
+  try {
+    const app = await initializeApp();
+    app.listen(process.env.PORT, () => {
+      console.log(`Server running at port ${process.env.PORT}`);
+    });
+  } catch (error) {
+    console.error("Failed to start server:", error);
+    process.exit(1);
+  }
+};
+
+startServer();

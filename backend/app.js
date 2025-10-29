@@ -41,7 +41,13 @@ app.get("/api/v1/test", (req, res) => {
 app.use("/api/v1/user", userRouter);
 app.use("/api/v1/job", jobRouter);
 app.use("/api/v1/application", applicationRouter);
-dbConnection();
 
 app.use(errorMiddleware);
-export default app;
+
+// Initialize database connection
+const initializeApp = async () => {
+  await dbConnection();
+  return app;
+};
+
+export default initializeApp;
